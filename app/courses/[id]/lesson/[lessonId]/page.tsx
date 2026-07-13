@@ -31,7 +31,7 @@ export default async function LessonPage({ params }: { params: { id: string; les
   return (
     <div className="p-4 md:p-8 max-w-4xl mx-auto">
       <nav className="mb-4 text-sm text-gray-500">
-        コース > {lesson.modules?.title || "レッスン"}
+        コース {'>'} {lesson.modules?.title || "レッスン"}
       </nav>
       <h1 className="text-3xl md:text-4xl font-bold mb-8">{lesson.title}</h1>
 
